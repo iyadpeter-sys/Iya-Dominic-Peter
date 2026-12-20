@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional profile of Iya Dominic Peter — public administrator, diplomat and economist.">
+  <meta name="theme-color" content="#12283f">
+  <title>Iya Dominic Peter | Professional Profile</title>
+  <style>
+    :root {
+      --navy: #12283f;
+      --navy-2: #1d3a56;
+      --gold: #c6a56a;
+      --gold-light: #eadfc9;
+      --ink: #172638;
+      --muted: #637184;
+      --paper: #f7f8fa;
+      --white: #fff;
+      --line: #e4e8ed;
+      --shadow: 0 18px 55px rgba(18,40,63,.10);
+      --radius: 22px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); background: var(--paper);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .container { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+    .topbar {
+      background: var(--navy); color: var(--white); position: sticky; top: 0; z-index: 20;
+      border-bottom: 1px solid rgba(255,255,255,.12);
+    }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { text-decoration: none; font-weight: 800; letter-spacing: .08em; font-size: 1.1rem; }
+    .brand span { color: var(--gold); }
+    .nav-links { display: flex; align-items: center; gap: 25px; }
+    .nav-links a { text-decoration: none; color: #e7edf3; font-size: .91rem; }
+    .nav-links a:hover { color: var(--gold-light); }
+    .menu-toggle {
+      display: none; border: 1px solid rgba(255,255,255,.35); background: transparent;
+      color: white; border-radius: 10px; padding: 8px 12px; font: inherit;
+    }
+    .hero {
+      color: white; background:
+        radial-gradient(circle at 82% 20%, rgba(198,165,106,.19), transparent 28%),
+        linear-gradient(125deg, #10243a 0%, #1b3b58 72%, #24425d 100%);
+      padding: 86px 0 92px; overflow: hidden;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.35fr .65fr; gap: 64px; align-items: center; }
+    .eyebrow { color: var(--gold-light); font-size: .76rem; letter-spacing: .19em; text-transform: uppercase; font-weight: 750; }
+    h1 { font-size: clamp(2.7rem, 6vw, 5rem); line-height: 1.04; letter-spacing: -.045em; margin: 17px 0 18px; }
+    .hero-role { color: #e7d4b1; font-size: clamp(1.05rem, 2vw, 1.35rem); font-weight: 550; margin: 0 0 22px; }
+    .hero-copy { max-width: 650px; color: #dce5ed; font-size: 1.06rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 30px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; text-decoration: none;
+      border-radius: 999px; padding: 12px 21px; font-weight: 700; font-size: .93rem;
+      border: 1px solid transparent; transition: .2s ease;
+    }
+    .btn-gold { background: var(--gold); color: #172638; }
+    .btn-gold:hover { background: #d8bd8d; transform: translateY(-1px); }
+    .btn-outline { color: white; border-color: rgba(255,255,255,.42); }
+    .btn-outline:hover { background: rgba(255,255,255,.08); }
+    .portrait-wrap { justify-self: end; width: min(100%, 310px); }
+    .portrait {
+      aspect-ratio: 4 / 5; border: 1px solid rgba(234,223,201,.45); border-radius: 170px 170px 24px 24px;
+      background: linear-gradient(150deg, rgba(255,255,255,.13), rgba(255,255,255,.035));
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; padding: 25px; box-shadow: 0 28px 70px rgba(0,0,0,.2);
+      overflow: hidden;
+    }
+    .initials {
+      width: 112px; height: 112px; border-radius: 50%; display: grid; place-items: center;
+      color: var(--navy); background: var(--gold-light); font-size: 2.2rem; font-weight: 800;
+      letter-spacing: -.04em; margin-bottom: 20px;
+    }
+    .portrait strong { color: white; }
+    .portrait small { color: #d7e0e8; margin-top: 6px; }
+    .current-role {
+      margin-top: -30px; position: relative; background: white; border-radius: 16px;
+      padding: 22px 26px; box-shadow: var(--shadow); display: flex; justify-content: space-between;
+      align-items: center; gap: 20px; border: 1px solid var(--line);
+    }
+    .current-role small { color: var(--muted); text-transform: uppercase; letter-spacing: .12em; font-size: .7rem; font-weight: 750; }
+    .current-role strong { display: block; color: var(--navy); font-size: 1.05rem; margin-top: 3px; }
+    .current-role .location { color: var(--muted); font-size: .9rem; }
+    .status-dot { width: 11px; height: 11px; border-radius: 50%; background: #6c9b83; flex: 0 0 auto; }
+    section { padding: 88px 0; }
+    .section-head { max-width: 690px; margin-bottom: 38px; }
+    .section-kicker { color: #9a7740; font-size: .75rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 800; }
+    h2 { color: var(--navy); font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; letter-spacing: -.035em; margin: 10px 0 13px; }
+    .section-intro { color: var(--muted); margin: 0; font-size: 1.03rem; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 46px; align-items: start; }
+    .about-copy p { color: #4e5d6d; margin: 0 0 16px; }
+    .quote-card { background: var(--navy); color: white; border-radius: var(--radius); padding: 32px; box-shadow: var(--shadow); }
+    .quote-mark { color: var(--gold); font-size: 2.5rem; line-height: 1; }
+    .quote-card p { font-size: 1.16rem; margin: 10px 0 0; line-height: 1.55; }
+    .quote-card small { display: block; margin-top: 22px; color: #cbd6e0; letter-spacing: .08em; text-transform: uppercase; font-size: .7rem; }
+    .education { background: white; }
+    .education-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .edu-card {
+      border: 1px solid var(--line); border-radius: 18px; padding: 25px; background: white;
+      min-height: 220px; transition: transform .2s, box-shadow .2s;
+    }
+    .edu-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .edu-icon { width: 43px; height: 43px; display: grid; place-items: center; border-radius: 13px; background: #f3eee5; color: #92703b; font-size: 1.2rem; }
+    .edu-card h3 { color: var(--navy); line-height: 1.35; font-size: 1.12rem; margin: 18px 0 8px; }
+    .edu-card p { color: var(--muted); margin: 0; font-size: .94rem; }
+    .degree-label { display: inline-block; margin-top: 16px; color: #96713b; font-size: .73rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .career-list { max-width: 850px; position: relative; margin-left: 8px; }
+    .career-list::before { content: ""; position: absolute; left: 10px; top: 10px; bottom: 12px; width: 1px; background: #d9c8a9; }
+    .career-item { display: grid; grid-template-columns: 22px 1fr; gap: 22px; position: relative; padding-bottom: 30px; }
+    .career-marker { width: 21px; height: 21px; background: var(--gold); border: 5px solid #f7f8fa; border-radius: 50%; z-index: 1; margin-top: 4px; }
+    .career-content { background: white; border: 1px solid var(--line); border-radius: 16px; padding: 21px 24px; }
+    .career-content h3 { margin: 0 0 5px; color: var(--navy); font-size: 1.1rem; }
+    .career-content p { margin: 0; color: var(--muted); }
+    .career-content .detail { margin-top: 10px; color: #4e5d6d; font-size: .94rem; }
+    .achievement-band { background: #f0eee9; }
+    .achievement-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .achievement-card { background: white; padding: 26px; border-radius: 17px; border: 1px solid #e8e3da; }
+    .achievement-card span { color: #a27b3e; font-size: 1.3rem; }
+    .achievement-card h3 { margin: 12px 0 7px; color: var(--navy); font-size: 1.05rem; }
+    .achievement-card p { margin: 0; color: var(--muted); font-size: .92rem; }
+    .contact { background: var(--navy); color: white; }
+    .contact h2 { color: white; }
+    .contact .section-kicker { color: var(--gold-light); }
+    .contact-panel { display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+    .contact-panel p { color: #d7e0e8; max-width: 620px; margin: 0; }
+    footer { background: #0c1c2c; color: #b9c5d0; padding: 23px 0; font-size: .85rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    .footer-inner strong { color: white; }
+    :focus-visible { outline: 3px solid #e1bd7e; outline-offset: 3px; }
+    @media (max-width: 780px) {
+      .hero { padding: 62px 0 75px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 38px; }
+      .portrait-wrap { justify-self: start; width: min(260px, 80%); }
+      .portrait { aspect-ratio: 5 / 4; border-radius: 110px 110px 20px 20px; }
+      .current-role { margin-top: -20px; }
+      .about-grid { grid-template-columns: 1fr; gap: 25px; }
+      .education-grid, .achievement-grid { grid-template-columns: 1fr; }
+      section { padding: 67px 0; }
+      .contact-panel { align-items: flex-start; flex-direction: column; }
+      .menu-toggle { display: inline-flex; }
+      .nav-links {
+        display: none; position: absolute; top: 76px; left: 0; right: 0; background: var(--navy);
+        padding: 18px 20px 24px; flex-direction: column; align-items: flex-start; gap: 15px;
+        border-top: 1px solid rgba(255,255,255,.12);
+      }
+      .nav-links.open { display: flex; }
+    }
+    @media print {
+      .topbar, .hero-actions, .btn { display: none !important; }
+      body { background: white; }
+      section { padding: 35px 0; break-inside: avoid; }
+      .hero { padding: 35px 0; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .current-role, .quote-card, .contact { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Iya Dominic Peter home">IDP<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">Biography</a>
+        <a href="#education">Education</a>
+        <a href="#career">Career</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Professional profile</div>
+          <h1>Iya Dominic<br>Peter</h1>
+          <p class="hero-role">Public Administrator&nbsp; | &nbsp;Diplomat&nbsp; | &nbsp;Economist</p>
+          <p class="hero-copy">A professional journey shaped by public service, economics, diplomacy and public administration.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#career">Explore career</a>
+            <a class="btn btn-outline" href="#about">Read biography</a>
+          </div>
+        </div>
+        <div class="portrait-wrap">
+          <div class="portrait" role="img" aria-label="Photograph placeholder; professional photo will be added later">
+            <div class="initials">IDP</div>
+            <strong>Photograph to be added</strong>
+            <small>Professional portrait</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="current-role">
+        <div>
+          <small>Current position</small>
+          <strong>Assistant Commissioner</strong>
+          <div class="location">South Sudan Revenue Authority · Headquarters, Juba</div>
+        </div>
+        <span class="status-dot" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Biography</div>
+          <h2>A journey in public service</h2>
+          <p class="section-intro">An overview of professional experience and academic development.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>Iya Dominic Peter is a public servant whose professional experience spans local revenue collection, diplomacy and public revenue administration.</p>
+            <p>His professional journey began after completing Senior Four, when he worked in rate collection at the Payam Headquarters in Juba. He later earned a Bachelor of Arts in Economics from the Catholic University of Eastern Africa.</p>
+            <p>He subsequently served as a diplomat at the Ministry of Foreign Affairs and International Relations. He furthered his studies with a Master’s in Diplomacy and Global Studies from Victoria University and a Master’s in Public Administration from the University of Juba.</p>
+            <p>He currently serves as an Assistant Commissioner at the South Sudan Revenue Authority Headquarters in Juba.</p>
+          </div>
+          <aside class="quote-card">
+            <div class="quote-mark">“</div>
+            <p>A professional path connecting economic understanding, diplomatic experience and public administration.</p>
+            <small>Professional profile</small>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="education" id="education">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Academic background</div>
+          <h2>Education & qualifications</h2>
+          <p class="section-intro">Academic qualifications supporting a multidisciplinary career in economics, diplomacy and public administration.</p>
+        </div>
+        <div class="education-grid">
+          <article class="edu-card">
+            <div class="edu-icon" aria-hidden="true">✦</div>
+            <h3>Master’s in Diplomacy and Global Studies</h3>
+            <p>Victoria University</p>
+            <span class="degree-label">Postgraduate degree</span>
+          </article>
+          <article class="edu-card">
+            <div class="edu-icon" aria-hidden="true">✦</div>
+            <h3>Master’s in Public Administration</h3>
+            <p>University of Juba</p>
+            <span class="degree-label">Postgraduate degree</span>
+          </article>
+          <article class="edu-card">
+            <div class="edu-icon" aria-hidden="true">✦</div>
+            <h3>Bachelor of Arts in Economics</h3>
+            <p>Catholic University of Eastern Africa</p>
+            <span class="degree-label">Undergraduate degree</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="career">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Professional experience</div>
+          <h2>Career journey</h2>
+          <p class="section-intro">A developing record of service and professional responsibility. Dates can be added when you are ready.</p>
+        </div>
+        <div class="career-list">
+          <article class="career-item">
+            <span class="career-marker" aria-hidden="true"></span>
+            <div class="career-content">
+              <h3>Assistant Commissioner</h3>
+              <p>South Sudan Revenue Authority · Headquarters, Juba</p>
+              <p class="detail">Current position.</p>
+            </div>
+          </article>
+          <article class="career-item">
+            <span class="career-marker" aria-hidden="true"></span>
+            <div class="career-content">
+              <h3>Diplomat</h3>
+              <p>Ministry of Foreign Affairs and International Relations</p>
+              <p class="detail">Professional experience in diplomacy and international relations.</p>
+            </div>
+          </article>
+          <article class="career-item">
+            <span class="career-marker" aria-hidden="true"></span>
+            <div class="career-content">
+              <h3>Rate Collection</h3>
+              <p>Payam Headquarters, Juba</p>
+              <p class="detail">Early professional experience in local revenue collection after completing Senior Four.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="achievement-band" id="achievements">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Professional record</div>
+          <h2>Achievements & contributions</h2>
+          <p class="section-intro">This section is reserved for verified milestones and contributions. It can be expanded as further information is provided.</p>
+        </div>
+        <div class="achievement-grid">
+          <article class="achievement-card">
+            <span aria-hidden="true">◆</span>
+            <h3>Academic development</h3>
+            <p>Three university qualifications across economics, diplomacy and public administration.</p>
+          </article>
+          <article class="achievement-card">
+            <span aria-hidden="true">◆</span>
+            <h3>Public service experience</h3>
+            <p>Professional experience spanning local revenue collection, diplomatic service and revenue administration.</p>
+          </article>
+          <article class="achievement-card">
+            <span aria-hidden="true">◆</span>
+            <h3>Leadership & contributions</h3>
+            <p>Further responsibilities, projects, awards and achievements can be documented here when confirmed.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-panel">
+        <div>
+          <div class="section-kicker">Get in touch</div>
+          <h2>Professional contact</h2>
+          <p>Contact details and professional social links can be added when you choose which information you would like to make public.</p>
+        </div>
+        <a class="btn btn-gold" href="#home">Back to top ↑</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span><strong>Iya Dominic Peter</strong> · Professional Profile</span>
+      <span>© <span id="year"></span> · All rights reserved</span>
+    </div>
+  </footer>
+  <script>
+    const toggle = document.getElementById('menuToggle');
+    const links = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const isOpen = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(isOpen));
+    });
+    links.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
